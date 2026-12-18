@@ -1,6 +1,6 @@
 # My Bio  
 
-Hello everyone :relaxed:! I am a PhD student at Fundação Getúlio Vargas [(FGV-EPGE)](https://epge.fgv.br/). My researh interests are mainly Urban Economics and Development (overall applied micro!) and my preferrerd coding languages are R, Stata and (currently learning) Python.
+Hello everyone :relaxed:! I am a PhD student at Fundação Getúlio Vargas [(FGV-EPGE)](https://epge.fgv.br/). My researh interests are mainly Urban Economics and Development (overall applied micro!) and my preferrerd coding languages are Python and R.
 
 ## Education
 
