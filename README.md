@@ -4,7 +4,7 @@ Hello everyone :relaxed:! I am a PhD student at Fundação Getúlio Vargas [(FGV
 
 ## Education
 
-* PhD in Economics, Brazilian School of Economics, Fundação Getúlio Vargas. 2021 - ongoing.
+* PhD in Economics, Brazilian School of Economics, Fundação Getúlio Vargas. 2021 - 2025.
 * B.A in Economics, Universidade Federal do Paraná, UFPR. 2016-2020.
 
 ## Contact
